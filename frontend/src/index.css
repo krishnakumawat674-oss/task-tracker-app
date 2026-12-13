@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0f1c24;
+  --color-mist: #d7e6ea;
+  --color-foam: #f4faf8;
+  --color-sea: #1f6f78;
+  --color-sea-dark: #15545b;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background-color: var(--color-mist);
+  -webkit-font-smoothing: antialiased;
+}
